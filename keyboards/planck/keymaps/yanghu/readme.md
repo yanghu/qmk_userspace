@@ -1,0 +1,9 @@
+# yanghu's Planck rev6 Keymap
+
+- Layout: `LAYOUT_planck_1x2uR` (right 2u spacebar)
+- Home Row Mods (`A`=Ctrl, `S`=Shift, `F`=Numpad, `K`=Ctrl) with QMK native **Chordal Hold** and Force-Hold
+- Double-tap Left Shift for **Caps Word**
+- `Shift + Backspace` → `Delete` via QMK Key Overrides
+- `J + K` combo → `ESC`
+- Automatic macOS / Windows+Linux default layer switching via OS Detection
+- Encoder mode cycling (`Volume` → `_ENC_SCROLL` → `_ENC_VIM`) via `ENC_SWITCH`

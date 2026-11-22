@@ -1,0 +1,26 @@
+# yanghu QMK External Userspace
+
+Personal QMK External Userspace configuration for **Planck rev6** (`LAYOUT_planck_1x2uR`).
+
+## Key Features
+- **OS Detection**: Automatically switches default layer between `_BASE` (Windows/Linux) and `_BASE_MAC` (macOS/iOS).
+- **Home Row Mods + Chordal Hold**: Native QMK `CHORDAL_HOLD` with explicit Planck handedness layout and per-key `TAPPING_TERM` / `PERMISSIVE_HOLD` / Force-Hold (`get_quick_tap_term() == 0`).
+- **Caps Word**: Zero-latency Left Shift (`KC_LSFT`); double-tap Left Shift activates Caps Word (with white RGB indicator).
+- **Key Overrides**: Native `Shift + Backspace → Delete`.
+- **Combos**: `J + K → ESC`.
+- **Rotary Encoder**: Volume control by default; toggleable scroll (`_ENC_SCROLL`) and Vim scroll (`_ENC_VIM`) modes via `ENC_SWITCH`.
+- **RGB Layers**: Visual layer & Caps Lock / Caps Word indicators across all 9 Planck rev6 LEDs.
+
+## Building Firmware
+
+### GitHub Actions (Automatic)
+Every push to `main` builds `planck_rev6_yanghu.bin` against upstream `qmk/qmk_firmware@master` and publishes it under GitHub Releases.
+
+### Local Build
+```sh
+git clone https://github.com/yanghu/qmk_userspace.git
+qmk config user.overlay_dir="$(realpath qmk_userspace)"
+qmk userspace-compile
+# or flash directly:
+qmk flash -kb planck/rev6 -km yanghu
+```
