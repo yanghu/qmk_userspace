@@ -4,7 +4,7 @@ Personal QMK External Userspace configuration for **Planck rev6** (`LAYOUT_planc
 
 ## Key Features
 - **OS Detection**: Automatically switches default layer between `_BASE` (Windows/Linux) and `_BASE_MAC` (macOS/iOS).
-- **Home Row Mods + Chordal Hold**: Native QMK `CHORDAL_HOLD` with explicit Planck handedness layout and per-key `TAPPING_TERM` / `PERMISSIVE_HOLD` / Force-Hold (`get_quick_tap_term() == 0`).
+- **Home Row Mods**: Conservative tap-hold tuning (`A`/`K`=Ctrl, `F`=Numpad) with per-key `TAPPING_TERM` and Force-Hold (`get_quick_tap_term() == 0`); `PERMISSIVE_HOLD` enabled only on `NAV_ENT`.
 - **Caps Word**: Zero-latency Left Shift (`KC_LSFT`); double-tap Left Shift activates Caps Word (with white RGB indicator).
 - **Key Overrides**: Native `Shift + Backspace → Delete`.
 - **Combos**: `J + K → ESC`.

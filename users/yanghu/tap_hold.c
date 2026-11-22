@@ -30,13 +30,9 @@ uint16_t get_quick_tap_term(uint16_t keycode, keyrecord_t *record) {
 
 bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
-        // Paired with CHORDAL_HOLD: opposite-hand chords resolve crisply as hold,
-        // while same-hand rolls settle as tap
-        case HOME_A:
-        case HOME_F:
-        case HOME_K:
+        // Keep Home Row Mods and SFT_SPACE conservative (require full TAPPING_TERM)
+        // to avoid accidental triggers during fast English/Pinyin rolling.
         case NAV_ENT:
-        case SFT_SPACE:
             return true;
         default:
             return false;

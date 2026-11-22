@@ -120,15 +120,6 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         ENC_SWITCH, __________BLANK5__________, __________BLANK5__________
     ),
 };
-
-// Chordal Hold handedness map for Planck 1x2uR
-// Bottom row uses '*' so thumb modifiers (e.g., SFT_SPACE, NAV_ENT) work with either hand.
-const char chordal_hold_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = LAYOUT_wrapper(
-    'L', 'L', 'L', 'L', 'L', 'L',  'R', 'R', 'R', 'R', 'R', 'R',
-    'L', 'L', 'L', 'L', 'L', 'L',  'R', 'R', 'R', 'R', 'R', 'R',
-    'L', 'L', 'L', 'L', 'L', 'L',  'R', 'R', 'R', 'R', 'R', 'R',
-    '*', '*', '*', '*', '*', '*',  '*',      '*', '*', '*', '*'
-);
 // clang-format on
 
 // Key Overrides: Shift + Backspace -> Delete

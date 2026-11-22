@@ -1,7 +1,7 @@
 # yanghu's Planck rev6 Keymap
 
 - Layout: `LAYOUT_planck_1x2uR` (right 2u spacebar)
-- Home Row Mods (`A`=Ctrl, `F`=Numpad, `K`=Ctrl) with QMK native **Chordal Hold** and Force-Hold
+- Home Row Mods (`A`=Ctrl, `F`=Numpad, `K`=Ctrl) with conservative tap-hold (`PERMISSIVE_HOLD` only on `NAV_ENT`) and Force-Hold
 - Double-tap Left Shift for **Caps Word**
 - `Shift + Backspace` → `Delete` via QMK Key Overrides
 - `J + K` combo → `ESC`
