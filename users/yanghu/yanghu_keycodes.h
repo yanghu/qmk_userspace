@@ -17,4 +17,5 @@ enum custom_keys {
     KC_ATAB,
     KC_GTAB,
     KC_GTILDE,
+    KC_IME,
 };

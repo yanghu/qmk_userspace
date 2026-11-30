@@ -44,11 +44,11 @@
 // ------------------------------------------------------------------------------
 #define __________SYMBOL_L1__________            C(KC_W),   KC_EXLM, KC_AT,   KC_HASH, KC_DLR,  KC_PERC
 #define __________SYMBOL_L2__________            KC_ATAB,   KC_LBRC, KC_RBRC, KC_LCBR, KC_RCBR, G(KC_SPACE)
-#define __________SYMBOL_L3__________            _______,   KC_PIPE, KC_GRV,  KC_BSLS, KC_TILD, C(KC_SPACE)
+#define __________SYMBOL_L3__________            _______,   KC_PIPE, KC_GRV,  KC_BSLS, KC_TILD, KC_IME
 
 #define __________SYMBOL_L1_MAC______            G(KC_W),   KC_EXLM, KC_AT,   KC_HASH, KC_DLR,  KC_PERC
 #define __________SYMBOL_L2_MAC______            KC_GTAB,   KC_LBRC, KC_RBRC, KC_LCBR, KC_RCBR, G(KC_T)
-#define __________SYMBOL_L3_MAC______            KC_GTILDE, KC_PIPE, KC_GRV,  KC_BSLS, KC_TILD, C(KC_SPACE)
+#define __________SYMBOL_L3_MAC______            KC_GTILDE, KC_PIPE, KC_GRV,  KC_BSLS, KC_TILD, KC_IME
 
 #define __________SYMBOL_R1__________            KC_CIRC,    KC_AMPR, KC_ASTR, KC_LPRN, KC_RPRN, C(KC_BSPC)
 #define __________SYMBOL_R1_MAC______            KC_CIRC,    KC_AMPR, KC_ASTR, KC_LPRN, KC_RPRN, A(KC_BSPC)

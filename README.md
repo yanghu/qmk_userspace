@@ -8,6 +8,8 @@ Personal QMK External Userspace configuration for **Planck rev6** (`LAYOUT_planc
 - **Caps Word**: Zero-latency Left Shift (`KC_LSFT`); double-tap Left Shift activates Caps Word (with white RGB indicator).
 - **Key Overrides**: Native `Shift + Backspace → Delete`.
 - **Combos**: `J + K → ESC`.
+- **IME Switch Macro (`KC_IME`)**: Staggered `Ctrl + Space` sequence (`35ms` intervals + `200ms` anti-chatter cooldown) for reliable macOS input source switching.
+- **Debounce**: `asym_eager_defer_pk` at `10ms` (zero press latency, filters release/switch chatter).
 - **Rotary Encoder**: Volume control by default; toggleable scroll (`_ENC_SCROLL`) and Vim scroll (`_ENC_VIM`) modes via `ENC_SWITCH`.
 - **RGB Layers**: Visual layer & Caps Lock / Caps Word indicators across all 9 Planck rev6 LEDs.
 

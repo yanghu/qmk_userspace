@@ -51,6 +51,22 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
                 unregister_mods(MOD_BIT(KC_LSFT));
             }
             return false;
+
+        case KC_IME:
+            if (record->event.pressed) {
+                static uint32_t last_ime_time = 0;
+                static bool     ime_used      = false;
+                if (!ime_used || timer_elapsed32(last_ime_time) > 200) {
+                    ime_used      = true;
+                    last_ime_time = timer_read32();
+                    register_mods(MOD_BIT(KC_LCTL));
+                    wait_ms(35);
+                    tap_code_delay(KC_SPACE, 35);
+                    wait_ms(35);
+                    unregister_mods(MOD_BIT(KC_LCTL));
+                }
+            }
+            return false;
     }
 
     return process_record_keymap(keycode, record);
