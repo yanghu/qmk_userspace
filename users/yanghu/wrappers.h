@@ -6,7 +6,7 @@
 
 // QWERTY base blocks
 #define __________QWERTY_BASE_L1__________       KC_Q,    KC_W,    KC_E,    KC_R,    KC_T
-#define __________QWERTY_BASE_L2__________       HOME_A,  KC_S,    KC_D,    HOME_F,  KC_G
+#define __________QWERTY_BASE_L2__________       HOME_A,  HOME_S,  KC_D,    HOME_F,  KC_G
 #define __________QWERTY_BASE_L3__________       KC_Z,    KC_X,    KC_C,    KC_V,    KC_B
 
 #define __________QWERTY_BASE_R1__________       KC_Y,    KC_U,    KC_I,    KC_O,    KC_P

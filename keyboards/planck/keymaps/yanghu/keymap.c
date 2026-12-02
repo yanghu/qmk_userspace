@@ -129,11 +129,11 @@ const key_override_t *key_overrides[] = {
     &delete_key_override,
 };
 
-// Combos: J + K -> ESC
-const uint16_t PROGMEM jk_esc_combo[] = {KC_J, HOME_K, COMBO_END};
+// Combos: M + , -> ESC
+const uint16_t PROGMEM m_comma_esc_combo[] = {KC_M, KC_COMM, COMBO_END};
 
 combo_t key_combos[] = {
-    COMBO(jk_esc_combo, KC_ESC),
+    COMBO(m_comma_esc_combo, KC_ESC),
 };
 
 // Rotary encoder

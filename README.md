@@ -4,10 +4,10 @@ Personal QMK External Userspace configuration for **Planck rev6** (`LAYOUT_planc
 
 ## Key Features
 - **OS Detection**: Automatically switches default layer between `_BASE` (Windows/Linux) and `_BASE_MAC` (macOS/iOS).
-- **Home Row Mods**: Conservative tap-hold tuning (`A`/`K`=Ctrl, `F`=Numpad) with per-key `TAPPING_TERM` and Force-Hold (`get_quick_tap_term() == 0`); `PERMISSIVE_HOLD` enabled only on `NAV_ENT`.
+- **Home Row Mods**: Conservative tap-hold tuning (`A`/`K`=Ctrl, `S`=Shift, `F`=Numpad) with per-key `TAPPING_TERM` and Force-Hold (`get_quick_tap_term() == 0`); `PERMISSIVE_HOLD` enabled only on `NAV_ENT`.
 - **Caps Word**: Zero-latency Left Shift (`KC_LSFT`); double-tap Left Shift activates Caps Word (with white RGB indicator).
 - **Key Overrides**: Native `Shift + Backspace → Delete`.
-- **Combos**: `J + K → ESC`.
+- **Combos**: `M + , → ESC`.
 - **IME Switch Macro (`KC_IME`)**: Staggered `Ctrl + Space` sequence (`35ms` intervals + `200ms` anti-chatter cooldown) for reliable macOS input source switching.
 - **Debounce**: `asym_eager_defer_pk` at `10ms` (zero press latency, filters release/switch chatter).
 - **Rotary Encoder**: Volume control by default; toggleable scroll (`_ENC_SCROLL`) and Vim scroll (`_ENC_VIM`) modes via `ENC_SWITCH`.
