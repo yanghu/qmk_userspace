@@ -7,3 +7,4 @@
 - `M + ,` combo → `ESC`
 - Automatic macOS / Windows+Linux default layer switching via OS Detection
 - Encoder mode cycling (`Volume` → `_ENC_SCROLL` → `_ENC_VIM`) via `ENC_SWITCH`
+- Dedicated Voice / AI key at Row 4 Col 1 (`Ctrl+M` on `_BASE`, `F17` on `_BASE_MAC` for Hammerspoon `button-adapter`)

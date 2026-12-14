@@ -26,14 +26,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         __________QWERTY_L1__________,        __________QWERTY_R1__________,
         __________QWERTY_L2__________,        __________QWERTY_R2__________,
         __________QWERTY_L3__________,        __________QWERTY_R3__________,
-        DF(_GAME),  KC_LGUI, KC_LALT, KC_LGUI, MO(_SYMBOL),     NAV_ENT, SFT_SPACE,   OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
+        DF(_GAME),  C(KC_M), KC_LALT, KC_LGUI, MO(_SYMBOL),     NAV_ENT, SFT_SPACE,   OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
     ),
 
     [_BASE_MAC] = LAYOUT_wrapper(
         __________QWERTY_L1__________,        __________QWERTY_R1__________,
         __________QWERTY_L2__________,        __________QWERTY_R2__________,
         __________QWERTY_L3__________,        __________QWERTY_R3__________,
-        ENC_SWITCH, KC_LGUI, KC_LALT, KC_LGUI, MO(_SYMBOL_MAC), NAV_ENT, SFT_SPACE,   OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
+        ENC_SWITCH, KC_F17,  KC_LALT, KC_LGUI, MO(_SYMBOL_MAC), NAV_ENT, SFT_SPACE,   OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
     ),
 
     [_GAME] = LAYOUT_wrapper(
@@ -47,7 +47,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         __________QWERTY_L1__________,        __________QWERTY_R1__________,
         __________QWERTY_SIMPLE_L2__________, __________QWERTY_SIMPLE_R2__________,
         __________QWERTY_L3__________,        __________QWERTY_R3__________,
-        DF(_BASE),  KC_LGUI, KC_LALT, KC_LGUI, MO(_SYMBOL_MAC), NAV_ENT, KC_SPACE,    OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
+        DF(_BASE),  KC_F17,  KC_LALT, KC_LGUI, MO(_SYMBOL_MAC), NAV_ENT, KC_SPACE,    OPT_LEFT, KC_DOWN, KC_UP, LT(_PSCR, KC_RGHT)
     ),
 
     [_SYMBOL] = LAYOUT_wrapper(

@@ -11,6 +11,7 @@ Personal QMK External Userspace configuration for **Planck rev6** (`LAYOUT_planc
 - **IME Switch Macro (`KC_IME`)**: Staggered `Ctrl + Space` sequence (`35ms` intervals + `200ms` anti-chatter cooldown) for reliable macOS input source switching.
 - **Debounce**: `asym_eager_defer_pk` at `10ms` (zero press latency, filters release/switch chatter).
 - **Rotary Encoder**: Volume control by default; toggleable scroll (`_ENC_SCROLL`) and Vim scroll (`_ENC_VIM`) modes via `ENC_SWITCH`.
+- **Voice / AI Key (Row 4 Col 1)**: Dedicated `Ctrl + M` on `_BASE` (Windows/Linux) and `F17` on `_BASE_MAC` / `_BASE_SIMPLE` (matching [`yanghu/button-adapter`](https://github.com/yanghu/button-adapter) Hammerspoon routing for voice input & Meet mute).
 - **RGB Layers**: Visual layer & Caps Lock / Caps Word indicators across all 9 Planck rev6 LEDs.
 
 ## Building Firmware
